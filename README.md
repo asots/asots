@@ -1,6 +1,6 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg">
-  <img src="assets/hero-light.svg" width="100%" alt="asots · 田园小筑 — DeepSeek Harness plugin builder">
+  <img src="assets/hero-light.svg" width="100%" alt="asots — DeepSeek Harness plugin builder">
 </picture>
 
 <a href="https://git.io/typing-svg">
@@ -8,7 +8,7 @@
 </a>
 
 <img src="https://img.shields.io/badge/DeepSeek%20Harness-plugin%20builder-0b1220?style=for-the-badge&labelColor=0b1220&color=22d3ee" alt="DeepSeek Harness plugin builder">
-<img src="https://img.shields.io/badge/%E7%94%B0%E5%9B%AD%E5%B0%8F%E7%AD%91-building%20in%20public-0b1220?style=for-the-badge&labelColor=0b1220&color=8b5cf6" alt="building in public">
+<img src="https://img.shields.io/badge/asots-building%20in%20public-0b1220?style=for-the-badge&labelColor=0b1220&color=8b5cf6" alt="building in public">
 
 ## 现在 / Now
 
