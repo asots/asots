@@ -1,6 +1,6 @@
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg">
-  <img src="assets/hero-light.svg" width="100%" alt="asots — DeepSeek Harness plugin builder">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark-v2.svg">
+  <img src="assets/hero-light-v2.svg" width="100%" alt="asots — DeepSeek Harness plugin builder">
 </picture>
 
 <a href="https://git.io/typing-svg">
@@ -43,7 +43,7 @@
 
 ## GitHub 快照 / Stats
 
-<img src="assets/stats.svg" width="640" alt="GitHub stats for asots: repositories, followers, contributions, account age">
+<img src="assets/stats-v2.svg" width="640" alt="GitHub stats for asots: repositories, followers, contributions, account age">
 
 <img src="https://komarev.com/ghpvc/?username=asots&label=VISITORS&color=22d3ee&style=for-the-badge" alt="profile visitors">
 

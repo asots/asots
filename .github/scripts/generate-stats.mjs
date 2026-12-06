@@ -92,7 +92,7 @@ const svg = `<svg xmlns="http://www.w3.org/2000/svg" width="640" height="250" vi
 </svg>
 `
 
-const out = process.env.STATS_OUTPUT || 'assets/stats.svg'
+const out = process.env.STATS_OUTPUT || 'assets/stats-v2.svg'
 mkdirSync(dirname(out), { recursive: true })
 writeFileSync(out, svg, 'utf8')
 console.log(`wrote ${out} (${svg.length} bytes)`)
