@@ -23,8 +23,8 @@
   
   <text x="28" y="44" fill="#67e8f9" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" letter-spacing="2.5">OPEN SOURCE / 01</text>
   <text x="28" y="92" fill="url(#title)" font-family="Inter, Segoe UI, PingFang SC, Microsoft YaHei, sans-serif" font-size="34" font-weight="700">dsh-longsession</text>
-  <text x="28" y="126" fill="#94a3b8" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="14">把长会话已加载的页面历史裁回最近两轮，</text>
-  <text x="28" y="148" fill="#94a3b8" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="14">可逆收起 · 不刷新页面 · 不删除聊天记录</text>
+  <text x="28" y="126" fill="#94a3b8" font-family="Inter, Segoe UI, PingFang SC, Microsoft YaHei, sans-serif" font-size="14">Keep long-session page history trimmed to the last two turns.</text>
+  <text x="28" y="148" fill="#94a3b8" font-family="Inter, Segoe UI, PingFang SC, Microsoft YaHei, sans-serif" font-size="14">Reversible collapse · no refresh · no history deleted</text>
   <g font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11">
     <rect x="28" y="168" width="98" height="24" rx="12" fill="#102238" stroke="#2b3f5c"/>
     <text x="42" y="184" fill="#facc15">JavaScript</text>

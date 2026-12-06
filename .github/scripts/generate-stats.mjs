@@ -88,11 +88,11 @@ const svg = `<svg xmlns="http://www.w3.org/2000/svg" width="640" height="250" vi
     </g>
   </g>
   <text x="28" y="206" fill="#64748b" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10">updated ${today} · github.com/${login}</text>
-  <text x="28" y="228" fill="#94a3b8" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="11">长期关注桌面端 AI 工具的性能、交互与可维护性。</text>
+  <text x="28" y="228" fill="#94a3b8" font-family="Inter, Segoe UI, PingFang SC, Microsoft YaHei, sans-serif" font-size="11">Long-term focus on performance, interaction, and maintainability of desktop AI tools.</text>
 </svg>
 `
 
-const out = process.env.STATS_OUTPUT || 'assets/stats-v2.svg'
+const out = process.env.STATS_OUTPUT || 'assets/stats-en.svg'
 mkdirSync(dirname(out), { recursive: true })
 writeFileSync(out, svg, 'utf8')
 console.log(`wrote ${out} (${svg.length} bytes)`)
